@@ -7,6 +7,8 @@ const experienceData = [
         date: "April 2025 - Present",
         company: "Bank of Canada",
         title: "Data Engineer",
+        // Placeholder: same text as the internship until the full-time work is written up
+        description: `Developed and optimized 15+ data pipelines using Azure Data Factory and Azure Databricks, improving data ingestion efficiency by 60% through Python scripting and SQL queries. Implemented Autoloader streaming and batch processes for real-time data ingestion, reducing data latency by 90% and supporting integration for over 1TB of data daily. Applied machine learning models using scikit-learn in Databricks for forecasting financial data, improving forecasting accuracy by 30%. Utilized Azure Logic Apps and Azure Functions to automate 20+ workflows, streamlining operations and reducing manual data management tasks by 50%.`,
         logo: bankOfCanadaLogo
     },
     {
