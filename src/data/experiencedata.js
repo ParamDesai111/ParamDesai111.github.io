@@ -4,14 +4,21 @@ import avanadeLogo from '../images/avanade.png';
 const experienceData = [
     {
         id: 1,
-        date: "April 2024 - Present",
+        date: "April 2025 - Present",
         company: "Bank of Canada",
-        title: "Software Engineering Intern",
-        description: `Developed and optimized 15+ data pipelines using Azure Data Factory and Azure Databricks, improving data ingestion efficiency by 60% through Python scripting and SQL queries. Implemented Autoloader streaming and batch processes for real-time data ingestion, reducing data latency by 90% and supporting integration for over 1TB of data daily. Applied machine learning models using scikit-learn in Databricks for forecasting financial data, improving forecasting accuracy by 30%. Utilized Azure Logic Apps and Azure Functions to automate 20+ workflows, streamlining operations and reducing manual data management tasks by 50%.`,
+        title: "Data Engineer",
         logo: bankOfCanadaLogo
     },
     {
         id: 2,
+        date: "April 2024 - April 2025",
+        company: "Bank of Canada",
+        title: "Data Engineering Intern",
+        description: `Developed and optimized 15+ data pipelines using Azure Data Factory and Azure Databricks, improving data ingestion efficiency by 60% through Python scripting and SQL queries. Implemented Autoloader streaming and batch processes for real-time data ingestion, reducing data latency by 90% and supporting integration for over 1TB of data daily. Applied machine learning models using scikit-learn in Databricks for forecasting financial data, improving forecasting accuracy by 30%. Utilized Azure Logic Apps and Azure Functions to automate 20+ workflows, streamlining operations and reducing manual data management tasks by 50%.`,
+        logo: bankOfCanadaLogo
+    },
+    {
+        id: 3,
         date: "July 2023 - October 2023",
         company: "Avanade Inc.",
         title: "Cloud Development Intern",
@@ -27,7 +34,7 @@ const experienceData = [
         logo: avanadeLogo
     },
     {
-        id: 3,
+        id: 4,
         date: "Graduation Expected April 2027",
         company: "Carleton University",
         title: "Bachelor of Computer Science (Major in Artificial Intelligence/Machine Learning)",

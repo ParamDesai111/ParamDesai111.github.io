@@ -16,7 +16,7 @@ function ExperienceSection() {
               {/* <h3>{item.title}</h3> */}
               <div className = "timeline-company">{item.company}</div>
               {/* <h4>{item.company}</h4> */}
-              <div className = "timeline-description">{item.description}</div>
+              {item.description && <div className = "timeline-description">{item.description}</div>}
               {/* <p>{item.description}</p> */}
             </div>
             <div className="timeline-logo">

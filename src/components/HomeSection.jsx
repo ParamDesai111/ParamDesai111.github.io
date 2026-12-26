@@ -20,7 +20,7 @@ function HomeSection() {
         </div>
         <div className="col-md-6">
         <h1><span className="typing-animation">Hi, I'm Param Desai.</span></h1>
-          <p>I build data pipelines and machine learning systems on Azure. I'm a Software Engineering Intern at the Bank of Canada and a Computer Science student at Carleton University, graduating in April 2027.</p>
+          <p>I build data pipelines and machine learning systems on Azure. I'm a Data Engineer at the Bank of Canada and a Computer Science student at Carleton University, graduating in April 2027.</p>
           <div className="button-and-icons">
             <div className="social-links">
               <a href="https://github.com/ParamDesai111" className="social-link" data-tooltip="Github" target="_blank" rel="noopener noreferrer"><FaGithub /><span>Github</span></a>
