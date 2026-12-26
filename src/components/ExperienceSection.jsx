@@ -1,9 +1,10 @@
 import React from 'react';
+import { FaUniversity } from 'react-icons/fa';
 import experienceData from '../data/experiencedata.js'; // Adjusted import path
 
 function ExperienceSection() {
   return (
-    <section id="experience" className="container mt-5">
+    <section className="container mt-5">
       <h2>Experience Timeline</h2>
       <div className="timeline">
         {experienceData.map(item => (
@@ -19,7 +20,9 @@ function ExperienceSection() {
               {/* <p>{item.description}</p> */}
             </div>
             <div className="timeline-logo">
-              <img src={item.logo} alt="Company Logo" />
+              {item.logo
+                ? <img src={item.logo} alt={`${item.company} logo`} />
+                : <FaUniversity className="timeline-logo-icon" aria-hidden="true" />}
             </div>
           </div>
         ))}

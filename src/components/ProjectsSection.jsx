@@ -4,7 +4,7 @@ import projectData from '../data/projectdata'; // Your projects data
 
 function ProjectsSection() {
   return (
-    <section id="projects" className="container mt-5">
+    <section className="container mt-5">
       <h2 className="text-center mb-4">Projects</h2>
       <div className="row">
         {projectData.map(item => (

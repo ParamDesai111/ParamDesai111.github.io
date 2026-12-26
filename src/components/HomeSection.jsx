@@ -2,49 +2,25 @@ import React from 'react';
 import faceImage from '../images/face.jpg'; // Import your face image
 import resumepdf from '../images/ResumeParamDesai.pdf'; // Import your resume pdf
 import { FaGithub, FaLinkedin, FaAt, FaScroll } from 'react-icons/fa'; // Import icons
-import jsLogo from '../images/js.png'; 
-import azureLogo from '../images/azure.png'; 
-import cLogo from '../images/C.png'; 
-import gitLogo from '../images/git.png'; 
-import graphLogo from '../images/graphql.png'; 
-import reactLogo from '../images/react.png'; 
-import javaLogo from '../images/java.png';
-import mongodbLogo from '../images/mongodb.png'; 
-import nodejsLogo from '../images/nodejs.png'; 
-import pythonLogo from '../images/python.png'; 
-import powershellLogo from '../images/powershell.png'; 
-
-
-
+import { orbitSkills } from '../data/skills';
 
 function HomeSection() {
   return (
-    <section id="home" className="container mt-5">
+    <section className="container mt-5">
       <div className="row align-items-center">
         <div className="col-md-6 text-center">
           
           <div className="solar-system">
             <img src={faceImage} alt="Param Desai" className="profile-image" />
-            {/* <img src={jsLogo} alt="JavaScript" className="orbit-logo orbit-1" /> */}
-            <img src={reactLogo} alt="React" className="orbit-logo orbit-2" />
-            <img src={cLogo} alt="React" className="orbit-logo orbit-3" />
-            <img src={azureLogo} alt="React" className="orbit-logo orbit-4" />
-            <img src={gitLogo} alt="React" className="orbit-logo orbit-5" />
-            <img src={graphLogo} alt="React" className="orbit-logo orbit-6" />
-            <img src={javaLogo} alt="React" className="orbit-logo orbit-7" />
-            <img src={mongodbLogo} alt="React" className="orbit-logo orbit-8" />
-            <img src={nodejsLogo} alt="React" className="orbit-logo orbit-9" />
-            <img src={pythonLogo} alt="React" className="orbit-logo orbit-10" />
-            <img src={powershellLogo} alt="React" className="orbit-logo orbit-11" />
-
-
-            {/* Add more logos in orbits */}
+            {orbitSkills.map(({ name, Icon, color }, index) => (
+              <Icon key={name} color={color} className={`orbit-logo orbit-${index + 2}`} aria-hidden="true" />
+            ))}
           </div>
           
         </div>
         <div className="col-md-6">
         <h1><span className="typing-animation">Hi, I'm Param Desai.</span></h1>
-          <p>I'm a full-stack engineer and a software developer with a passion to learn Artificial Intelligence and Machine Learning</p>
+          <p>I build data pipelines and machine learning systems on Azure. I'm a Software Engineering Intern at the Bank of Canada and a Computer Science student at Carleton University, graduating in April 2027.</p>
           <div className="button-and-icons">
             <div className="social-links">
               <a href="https://github.com/ParamDesai111" className="social-link" data-tooltip="Github" target="_blank" rel="noopener noreferrer"><FaGithub /><span>Github</span></a>

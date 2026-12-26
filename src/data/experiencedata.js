@@ -1,3 +1,6 @@
+import bankOfCanadaLogo from '../images/bank-of-canada.png';
+import avanadeLogo from '../images/avanade.png';
+
 const experienceData = [
     {
         id: 1,
@@ -5,7 +8,7 @@ const experienceData = [
         company: "Bank of Canada",
         title: "Software Engineering Intern",
         description: `Developed and optimized 15+ data pipelines using Azure Data Factory and Azure Databricks, improving data ingestion efficiency by 60% through Python scripting and SQL queries. Implemented Autoloader streaming and batch processes for real-time data ingestion, reducing data latency by 90% and supporting integration for over 1TB of data daily. Applied machine learning models using scikit-learn in Databricks for forecasting financial data, improving forecasting accuracy by 30%. Utilized Azure Logic Apps and Azure Functions to automate 20+ workflows, streamlining operations and reducing manual data management tasks by 50%.`,
-        logo: 'https://cdn.freebiesupply.com/logos/large/2x/bank-of-canada-logo-png-transparent.png'
+        logo: bankOfCanadaLogo
     },
     {
         id: 2,
@@ -21,15 +24,14 @@ const experienceData = [
         issues in applications hosted on Azure, as well as to develop robust 
         scripts for automating tasks, thereby streamlining system processes 
         and enhancing efficiency within the Azure environment.`,
-        logo: 'https://seeklogo.com/images/A/avanade-logo-60078FCF19-seeklogo.com.png'
+        logo: avanadeLogo
     },
     {
         id: 3,
-        date: "Graduation Expected May 2026",
+        date: "Graduation Expected April 2027",
         company: "Carleton University",
         title: "Bachelor of Computer Science (Major in Artificial Intelligence/Machine Learning)",
-        description: `Relevant Coursework: Data Structures and Algorithms, Systems Programming, Debugging and Analytical Skills`,
-        logo: 'https://www.fws.gov/sites/default/files/styles/large/public/2020-08/CarletonCrest2.png?itok=SLE-uiji'
+        description: `Relevant Coursework: Data Structures and Algorithms, Systems Programming, Debugging and Analytical Skills`
     }
     // Add more experiences here
 ];
