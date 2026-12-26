@@ -1,0 +1,63 @@
+import {
+  SiApachekafka, SiApachespark, SiCplusplus, SiDatabricks, SiDocker, SiFlask,
+  SiGit, SiGithubactions, SiJavascript, SiMicrosoftazure, SiMicrosoftsqlserver,
+  SiNumpy, SiPandas, SiPostgresql, SiPowershell, SiPython, SiPytorch, SiReact,
+  SiScikitlearn,
+} from 'react-icons/si';
+import { FaChartLine, FaCubes, FaDatabase, FaLayerGroup, FaStream } from 'react-icons/fa';
+
+// Order matters: the most relevant skills come first in each group.
+export const skillGroups = [
+  {
+    title: 'Data Engineering',
+    skills: [
+      { name: 'Python', Icon: SiPython, color: '#3776AB' },
+      { name: 'SQL', Icon: FaDatabase, color: '#336791' },
+      { name: 'PySpark', Icon: SiApachespark, color: '#E25A1C' },
+      { name: 'Databricks', Icon: SiDatabricks, color: '#FF3621' },
+      { name: 'Delta Lake', Icon: FaLayerGroup, color: '#00A0C6' },
+      { name: 'Azure Data Factory', Icon: FaStream, color: '#0078D4' },
+      { name: 'Kafka', Icon: SiApachekafka, color: '#231F20' },
+      { name: 'PostgreSQL', Icon: SiPostgresql, color: '#4169E1' },
+      { name: 'Azure SQL', Icon: SiMicrosoftsqlserver, color: '#CC2927' },
+    ],
+  },
+  {
+    title: 'Machine Learning',
+    skills: [
+      { name: 'scikit-learn', Icon: SiScikitlearn, color: '#F7931E' },
+      { name: 'PyTorch', Icon: SiPytorch, color: '#EE4C2C' },
+      { name: 'pandas', Icon: SiPandas, color: '#150458' },
+      { name: 'NumPy', Icon: SiNumpy, color: '#013243' },
+      { name: 'Time Series Forecasting', Icon: FaChartLine, color: '#2E7D32' },
+    ],
+  },
+  {
+    title: 'Cloud & DevOps',
+    skills: [
+      { name: 'Azure', Icon: SiMicrosoftazure, color: '#0078D4' },
+      { name: 'Docker', Icon: SiDocker, color: '#2496ED' },
+      { name: 'GitHub Actions (CI/CD)', Icon: SiGithubactions, color: '#2088FF' },
+      { name: 'Bicep (IaC)', Icon: FaCubes, color: '#0078D4' },
+      { name: 'Git', Icon: SiGit, color: '#F05032' },
+      { name: 'PowerShell', Icon: SiPowershell, color: '#5391FE' },
+    ],
+  },
+  {
+    title: 'Software Development',
+    skills: [
+      { name: 'React', Icon: SiReact, color: '#149ECA' },
+      { name: 'JavaScript', Icon: SiJavascript, color: '#B8A000' },
+      { name: 'Flask & REST APIs', Icon: SiFlask, color: '#000000' },
+      { name: 'C/C++', Icon: SiCplusplus, color: '#00599C' },
+    ],
+  },
+];
+
+// Logos that circle the profile photo, matched to .orbit-2 onwards in main.css.
+const orbitNames = [
+  'Python', 'PySpark', 'Azure', 'Databricks', 'PyTorch',
+  'scikit-learn', 'Docker', 'PostgreSQL', 'React', 'Git',
+];
+const allSkills = skillGroups.flatMap(group => group.skills);
+export const orbitSkills = orbitNames.map(name => allSkills.find(skill => skill.name === name));

@@ -22,14 +22,15 @@ function ProjectCard({ project }) {
         {/* Front of the card */}
         <div className="card-front">
           <h5 className="card-title">{project.title}</h5>
+          <p className="card-description">{project.description}</p>
           <div className="project-links" onClick={handleLinkClick}>
             {project.github_url && (
-              <a href={project.github_url} target="_blank" rel="noopener noreferrer" className="project-btn">
+              <a href={project.github_url} aria-label={`${project.title} on GitHub`} target="_blank" rel="noopener noreferrer" className="project-btn">
                 <FaGithub /> {/* GitHub Icon */}
               </a>
             )}
             {project.live_url && (
-              <a href={project.live_url} target="_blank" rel="noopener noreferrer" className="project-btn">
+              <a href={project.live_url} aria-label={`${project.title} live demo`} target="_blank" rel="noopener noreferrer" className="project-btn">
                 <FaLink /> {/* External Link Icon */}
               </a>
             )}

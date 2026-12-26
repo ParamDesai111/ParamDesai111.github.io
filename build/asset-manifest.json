@@ -1,25 +1,22 @@
 {
   "files": {
-    "main.css": "/static/css/main.c562bdde.css",
-    "main.js": "/static/js/main.817e138f.js",
+    "main.css": "/static/css/main.72fa6653.css",
+    "main.js": "/static/js/main.edf16dc6.js",
     "static/media/certification.png": "/static/media/certification.cdc7f59e079b9b8585c8.png",
-    "static/media/react.png": "/static/media/react.8a6fc0a24a800d1e0f4a.png",
-    "static/media/python.png": "/static/media/python.b0f8dfaf2e81a32f8f47.png",
-    "static/media/java.png": "/static/media/java.35397b59170cfd616fee.png",
-    "static/media/C.png": "/static/media/C.5185ce2f4c945505ee4f.png",
     "static/media/face.jpg": "/static/media/face.0bb798071d88f4fe0b75.jpg",
-    "static/media/ResumeParamDesai.pdf": "/static/media/ResumeParamDesai.a1571d457082a6b7899e.pdf",
-    "static/media/azure.png": "/static/media/azure.27603aaf1cc44b44deae.png",
-    "static/media/git.png": "/static/media/git.8dd3688bb1415872d423.png",
-    "static/media/graphql.png": "/static/media/graphql.1224fc6637ab2be805ae.png",
-    "static/media/css.png": "/static/media/css.443bc827ad57da012b4b.png",
-    "static/media/js.png": "/static/media/js.ac9e504211b46cfb0118.png",
+    "static/media/ResumeParamDesai.pdf": "/static/media/ResumeParamDesai.7a8ef381d9cfe96e1b4e.pdf",
+    "static/media/beyond.jpg": "/static/media/beyond.2bf255a93b07ec74d84f.jpg",
+    "static/media/Automate.jpg": "/static/media/Automate.bde6b192e6aa63905342.jpg",
+    "static/media/visio.jpg": "/static/media/visio.fa299de0dc1942679fa3.jpg",
+    "static/media/platform.jpg": "/static/media/platform.b471bc2ee254b5803987.jpg",
+    "static/media/avanade.png": "/static/media/avanade.08d884ce7f0eaced0e33.png",
+    "static/media/bank-of-canada.png": "/static/media/bank-of-canada.52728b3d332b4e8d4ec5.png",
     "index.html": "/index.html",
-    "main.c562bdde.css.map": "/static/css/main.c562bdde.css.map",
-    "main.817e138f.js.map": "/static/js/main.817e138f.js.map"
+    "main.72fa6653.css.map": "/static/css/main.72fa6653.css.map",
+    "main.edf16dc6.js.map": "/static/js/main.edf16dc6.js.map"
   },
   "entrypoints": [
-    "static/css/main.c562bdde.css",
-    "static/js/main.817e138f.js"
+    "static/css/main.72fa6653.css",
+    "static/js/main.edf16dc6.js"
   ]
 }
