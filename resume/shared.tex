@@ -1,0 +1,85 @@
+% !TEX root = ParamDesai_Resume.tex
+% Shared layout and header for all resume versions
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[top=0.45in,bottom=0.4in,left=0.55in,right=0.55in]{geometry}
+\usepackage{etoolbox}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{amssymb}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,urlcolor=blue,pdftitle={Param Desai - Resume},pdfauthor={Param Desai}]{hyperref}
+
+% Keep the PDF text readable by applicant tracking systems
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedright
+\hyphenpenalty=10000
+
+\titleformat{\section}{\normalsize\bfseries\uppercase}{}{0pt}{}[\vspace{-7pt}\rule{\linewidth}{0.4pt}]
+\titlespacing*{\section}{0pt}{7pt}{2pt}
+\setlist[itemize]{leftmargin=1.4em,itemsep=1pt,topsep=2pt,parsep=0pt,partopsep=0pt}
+
+\newcommand{\sep}{\ $\diamond$\ }
+% \entry{title}{organization}{location}{dates}
+\newcommand{\entry}[4]{\textbf{#1}, #2\ifdefempty{#3}{}{, #3}\hfill #4\par}
+% \project{name}{link}{technologies}
+\newcommand{\project}[3]{\textbf{#1} \href{https://github.com/ParamDesai111/#2}{(GitHub)}\hfill \textit{#3}\par}
+
+% ---- Details to fill in once; every version uses them ----
+\newcommand{\WorkStatus}{U.S. Citizen}  % For Canadian jobs, add your Canadian work authorization
+\newcommand{\BankLocation}{}            % e.g. City, ON
+\newcommand{\AvanadeLocation}{}         % Toronto, ON (add once BankLocation is filled in)
+
+\newcommand{\ResumeHeader}{%
+\begin{center}
+  {\LARGE\bfseries PARAM DESAI}\\[4pt]
+  647-571-1622 \sep Toronto, ON \sep \WorkStatus\\[2pt]
+  \href{mailto:param.desai101@gmail.com}{param.desai101@gmail.com} \sep
+  \href{https://www.linkedin.com/in/paramdesai111/}{linkedin.com/in/paramdesai111} \sep
+  \href{https://paramdesai.netlify.app/}{paramdesai.netlify.app} \sep
+  \href{https://github.com/ParamDesai111}{github.com/ParamDesai111}
+\end{center}
+\vspace{-6pt}
+}
+
+\newcommand{\ResumeFooter}{%
+\section{Education}
+\textbf{Bachelor of Computer Science (AI and Machine Learning)}, Carleton University\hfill Expected Apr 2027\par
+\textbf{GPA: 3.9/4.0} $\vert$ \textbf{Coursework:} Artificial Intelligence, Data Science (graduate level), Data Structures and Algorithms, Object-Oriented Software Engineering, Systems Programming
+}
+
+% ---- Bullets: edit the wording here, and the order in each version ----
+\newcommand{\Pipelines}{Built \textbf{25+ data pipelines} with Python, PySpark, Databricks, Delta Lake and Azure Functions, speeding up ingestion and processing of large economic datasets.}
+\newcommand{\Agent}{Designed and built an \textbf{agentic AI system} from scratch with Python, Azure AI Foundry and retrieval-augmented generation (RAG) that takes on multi-step tasks to replace manual work.}
+\newcommand{\Forecasting}{Developed \textbf{time series forecasting models} in Python with PyTorch and scikit-learn, and delivered them to users through self-serve web apps.}
+\newcommand{\Delivery}{Applied \textbf{MLOps and CI/CD} to test and deploy models and apps with Docker, Azure DevOps and pytest.}
+\newcommand{\WebApps}{Built full-stack forecasting web apps with \textbf{React and Go}, used by \textbf{75+ people} across a range of economic use cases.}
+\newcommand{\InternPipelines}{Developed and optimized \textbf{15+ data pipelines} with Azure Data Factory, Databricks, Python and SQL, improving ingestion efficiency by \textbf{60\%}.}
+\newcommand{\InternStreaming}{Implemented Auto Loader streaming and batch ingestion for \textbf{over 1 TB of data daily}, cutting data latency by \textbf{90\%}.}
+\newcommand{\InternForecasting}{Applied scikit-learn models in Databricks to forecast financial data, improving forecast accuracy by \textbf{30\%}.}
+\newcommand{\InternWorkflows}{Automated \textbf{20+ workflows} with Azure Logic Apps and Azure Functions, cutting manual data work by \textbf{50\%}.}
+\newcommand{\AvanadeSolutions}{Built solutions with Microsoft Azure, Power Platform and Logic Apps that streamlined business processes by \textbf{80\%}.}
+\newcommand{\AvanadeOffboarding}{Automated Azure Active Directory off-boarding with Logic Apps and PowerShell, eliminating the manual steps.}
+\newcommand{\AvanadeIssues}{Resolved \textbf{20+ system-level issues} in Azure-hosted applications, using PowerShell to automate system management.}
+\newcommand{\TradePipeline}{Built a lakehouse pipeline with \textbf{PySpark and Delta Lake} over \textbf{9 Statistics Canada tables} with two teammates.}
+\newcommand{\TradeForecast}{Forecast unemployment under tariff and infrastructure scenarios with ARIMAX, validated by rolling-origin backtesting.}
+\newcommand{\CrowdLensInfra}{Set up the \textbf{MLOps} foundation: 15 Azure resources in Bicep, Docker, autoscaling workers and GitHub Actions CI/CD.}
+\newcommand{\FashionModel}{Fine-tuned a \textbf{ResNet-18} model in PyTorch on \textbf{44,000 product images} to classify clothing into 45 categories.}
+\newcommand{\FashionStream}{Applied \textbf{MLOps} to run the trained model on Reddit images in Databricks and publish results to Azure Event Hubs.}
+\newcommand{\TradeFeatures}{Engineered lagged and year-over-year features in Spark, and ran fixed-effects panel regressions in statsmodels.}
+\newcommand{\CrowdLensData}{Built the Python ingestion service and a \textbf{PostgreSQL} schema with raw, dimension and fact tables for reviews.}
+\newcommand{\FashionDetect}{Combined it with a pre-trained Faster R-CNN detector to find and classify separate items within a photo.}
+\newcommand{\TradeIngest}{Automated parallel downloads of source data and metadata into bronze, silver and gold layers in \textbf{Unity Catalog}.}
+\newcommand{\FashionTrain}{Built the PyTorch training pipeline, covering label encoding, image normalization and batched loading.}
+\newcommand{\FashionStore}{Wrote \textbf{Kafka} consumers in Python and Spark Structured Streaming, with a Dockerized Hadoop cluster for storage.}
+\newcommand{\CrowdLensScope}{Designing a platform where users search for any business and see \textbf{AI insights} from its Google reviews: sentiment, pros and cons, trending themes and rating reliability.}
+\newcommand{\CrowdLensArch}{Architected a backend API, ingestion service and \textbf{ML worker} as Azure containers connected by Service Bus queues.}
