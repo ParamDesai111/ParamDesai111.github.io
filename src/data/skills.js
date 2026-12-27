@@ -1,10 +1,10 @@
 import {
-  SiApachekafka, SiApachespark, SiCplusplus, SiDatabricks, SiDocker, SiFlask,
-  SiGit, SiGithubactions, SiJavascript, SiMicrosoftazure, SiMicrosoftsqlserver,
-  SiNumpy, SiPandas, SiPostgresql, SiPowershell, SiPython, SiPytorch, SiReact,
+  SiApachekafka, SiApachespark, SiAzuredevops, SiAzurefunctions, SiCplusplus, SiDatabricks, SiDocker, SiFlask,
+  SiGit, SiGithubactions, SiGo, SiJavascript, SiMicrosoftazure, SiMicrosoftsqlserver,
+  SiNumpy, SiPandas, SiPostgresql, SiPowershell, SiPytest, SiPython, SiPytorch, SiReact,
   SiScikitlearn,
 } from 'react-icons/si';
-import { FaChartLine, FaCubes, FaDatabase, FaLayerGroup, FaStream } from 'react-icons/fa';
+import { FaBrain, FaChartLine, FaCubes, FaDatabase, FaLayerGroup, FaRobot, FaSearch, FaStream } from 'react-icons/fa';
 
 // Order matters: the most relevant skills come first in each group.
 export const skillGroups = [
@@ -23,10 +23,13 @@ export const skillGroups = [
     ],
   },
   {
-    title: 'Machine Learning',
+    title: 'AI & Machine Learning',
     skills: [
-      { name: 'scikit-learn', Icon: SiScikitlearn, color: '#F7931E' },
+      { name: 'AI Agents', Icon: FaRobot, color: '#6A1B9A' },
+      { name: 'RAG', Icon: FaSearch, color: '#00796B' },
+      { name: 'Azure AI Foundry', Icon: FaBrain, color: '#0078D4' },
       { name: 'PyTorch', Icon: SiPytorch, color: '#EE4C2C' },
+      { name: 'scikit-learn', Icon: SiScikitlearn, color: '#F7931E' },
       { name: 'pandas', Icon: SiPandas, color: '#150458' },
       { name: 'NumPy', Icon: SiNumpy, color: '#013243' },
       { name: 'Time Series Forecasting', Icon: FaChartLine, color: '#2E7D32' },
@@ -37,6 +40,8 @@ export const skillGroups = [
     skills: [
       { name: 'Azure', Icon: SiMicrosoftazure, color: '#0078D4' },
       { name: 'Docker', Icon: SiDocker, color: '#2496ED' },
+      { name: 'Azure DevOps (CI/CD)', Icon: SiAzuredevops, color: '#0078D7' },
+      { name: 'Azure Functions', Icon: SiAzurefunctions, color: '#0062AD' },
       { name: 'GitHub Actions (CI/CD)', Icon: SiGithubactions, color: '#2088FF' },
       { name: 'Bicep (IaC)', Icon: FaCubes, color: '#0078D4' },
       { name: 'Git', Icon: SiGit, color: '#F05032' },
@@ -46,9 +51,11 @@ export const skillGroups = [
   {
     title: 'Software Development',
     skills: [
+      { name: 'Go', Icon: SiGo, color: '#00ADD8' },
       { name: 'React', Icon: SiReact, color: '#149ECA' },
       { name: 'JavaScript', Icon: SiJavascript, color: '#B8A000' },
       { name: 'Flask & REST APIs', Icon: SiFlask, color: '#000000' },
+      { name: 'pytest', Icon: SiPytest, color: '#0A9EDC' },
       { name: 'C/C++', Icon: SiCplusplus, color: '#00599C' },
     ],
   },

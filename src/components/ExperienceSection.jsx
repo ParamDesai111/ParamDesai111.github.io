@@ -17,6 +17,11 @@ function ExperienceSection() {
               <div className = "timeline-company">{item.company}</div>
               {/* <h4>{item.company}</h4> */}
               {item.description && <div className = "timeline-description">{item.description}</div>}
+              {item.highlights && (
+                <ul className="timeline-highlights">
+                  {item.highlights.map(highlight => <li key={highlight}>{highlight}</li>)}
+                </ul>
+              )}
               {/* <p>{item.description}</p> */}
             </div>
             <div className="timeline-logo">
