@@ -1,9 +1,9 @@
 {
   "files": {
     "main.css": "/static/css/main.a925ad5d.css",
-    "main.js": "/static/js/main.a7ec67f9.js",
+    "main.js": "/static/js/main.6d79cc9e.js",
     "static/media/certification.png": "/static/media/certification.cdc7f59e079b9b8585c8.png",
-    "static/media/ResumeParamDesai.pdf": "/static/media/ResumeParamDesai.1320008f5a77cb8a6f5e.pdf",
+    "static/media/ResumeParamDesai.pdf": "/static/media/ResumeParamDesai.7638c2efad5d739af0cf.pdf",
     "static/media/face.jpg": "/static/media/face.0bb798071d88f4fe0b75.jpg",
     "static/media/beyond.jpg": "/static/media/beyond.2bf255a93b07ec74d84f.jpg",
     "static/media/Automate.jpg": "/static/media/Automate.bde6b192e6aa63905342.jpg",
@@ -13,10 +13,10 @@
     "static/media/bank-of-canada.png": "/static/media/bank-of-canada.52728b3d332b4e8d4ec5.png",
     "index.html": "/index.html",
     "main.a925ad5d.css.map": "/static/css/main.a925ad5d.css.map",
-    "main.a7ec67f9.js.map": "/static/js/main.a7ec67f9.js.map"
+    "main.6d79cc9e.js.map": "/static/js/main.6d79cc9e.js.map"
   },
   "entrypoints": [
     "static/css/main.a925ad5d.css",
-    "static/js/main.a7ec67f9.js"
+    "static/js/main.6d79cc9e.js"
   ]
 }
